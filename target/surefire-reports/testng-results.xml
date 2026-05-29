@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="9" passed="9" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-29T10:29:10 IST" name="Suite" finished-at="2026-05-29T10:29:28 IST" duration-ms="18316">
+    <groups>
+    </groups>
+    <test started-at="2026-05-29T10:29:10 IST" name="Test" finished-at="2026-05-29T10:29:28 IST" duration-ms="18316">
+      <class name="api.tests.DataProviderTest">
+        <test-method signature="createTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:11 IST" name="createTest" data-provider="Data1" finished-at="2026-05-29T10:29:14 IST" duration-ms="3312" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2026-05-28T04:30:59.055Z]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[placed]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[TRUE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="createTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:14 IST" name="createTest" data-provider="Data1" finished-at="2026-05-29T10:29:16 IST" duration-ms="1588" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2026-05-29T04:30:59.055Z]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[notplaced]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[FALSE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="createTest(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:1, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:16 IST" name="createTest" data-provider="Data1" finished-at="2026-05-29T10:29:17 IST" duration-ms="1495" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[6]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[2026-05-30T04:30:59.055Z]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[placed]]>
+              </value>
+            </param>
+            <param index="5">
+              <value>
+                <![CDATA[TRUE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createTest -->
+        <test-method signature="getTest(java.lang.String)[pri:2, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:17 IST" name="getTest" data-provider="userid" finished-at="2026-05-29T10:29:19 IST" duration-ms="1505" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getTest -->
+        <test-method signature="getTest(java.lang.String)[pri:2, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:19 IST" name="getTest" data-provider="userid" finished-at="2026-05-29T10:29:21 IST" duration-ms="1945" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getTest -->
+        <test-method signature="getTest(java.lang.String)[pri:2, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:21 IST" name="getTest" data-provider="userid" finished-at="2026-05-29T10:29:23 IST" duration-ms="1886" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getTest -->
+        <test-method signature="deleteTest(java.lang.String)[pri:3, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:23 IST" name="deleteTest" data-provider="userid" finished-at="2026-05-29T10:29:24 IST" duration-ms="1744" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteTest -->
+        <test-method signature="deleteTest(java.lang.String)[pri:3, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:25 IST" name="deleteTest" data-provider="userid" finished-at="2026-05-29T10:29:27 IST" duration-ms="2351" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteTest -->
+        <test-method signature="deleteTest(java.lang.String)[pri:3, instance:api.tests.DataProviderTest@2b76ff4e]" started-at="2026-05-29T10:29:27 IST" name="deleteTest" data-provider="userid" finished-at="2026-05-29T10:29:28 IST" duration-ms="1443" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteTest -->
+      </class> <!-- api.tests.DataProviderTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
